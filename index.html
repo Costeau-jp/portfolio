@@ -91,6 +91,7 @@ section{padding:104px 0;border-top:1px solid var(--line)}
 .feature h3{font-size:44px;font-weight:800;line-height:1}
 .kind{display:block;margin-bottom:12px;color:var(--graphite);font-size:15px}
 .feature p,.pair p{margin:14px 0 0;color:var(--graphite)}
+.feature.flip{grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);margin-bottom:72px}
 .pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px;margin-bottom:72px}
 .pair h3{font-size:28px;font-weight:700;margin-top:22px}
 .list{border-top:1.5px solid var(--ink)}
@@ -121,7 +122,8 @@ footer{border-top:1px solid var(--line);padding:28px 0 40px;color:var(--graphite
 footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 
 @media (max-width:860px){
-  .hero,.head,.feature,.pair,.services{grid-template-columns:minmax(0,1fr)}
+  .hero,.head,.feature,.feature.flip,.pair,.services{grid-template-columns:minmax(0,1fr)}
+  .feature.flip .shot{order:-1}
   .hero{padding-top:32px;padding-bottom:80px;gap:24px}
   .head{gap:14px;margin-bottom:40px}
   .mark{order:-1;width:160px;justify-self:start}
@@ -179,15 +181,21 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
     <div class="wrap">
       <div class="head">
         <h2>What I take on</h2>
-        <p>School projects from the proposal to the defense. Send the requirements and I'll tell you what's doable and by when.</p>
+        <p>School work across most subjects, from a single activity to a full thesis. Send the requirements and I'll tell you what's doable and by when.</p>
       </div>
       <div class="services">
         <div class="svc"><h3>Research papers</h3><p>Topics and titles, Chapters 1 to 5, related literature, methodology and formatting.</p></div>
         <div class="svc"><h3>Capstone and thesis systems</h3><p>Working systems built to your proposal: web apps, databases, dashboards and their documentation.</p></div>
-        <div class="svc"><h3>Games</h3><p>Playable games for game-dev subjects and capstones, from concept and mechanics to a build you can demo.</p></div>
+        <div class="svc"><h3>Programming activities</h3><p>Lab exercises, machine problems and coding assignments, plus fixing code that won’t run.</p></div>
         <div class="svc"><h3>Mobile apps</h3><p>Android apps built in Android Studio, from the first screen to an APK.</p></div>
+        <div class="svc"><h3>Websites</h3><p>Landing pages, portfolios and web apps, put online so you can share the link.</p></div>
+        <div class="svc"><h3>Games</h3><p>Playable games for game-dev subjects and capstones, from concept and mechanics to a build you can demo.</p></div>
+        <div class="svc"><h3>Databases and SQL</h3><p>ERDs, normalization, queries and a working database behind your system.</p></div>
+        <div class="svc"><h3>Networking</h3><p>Cisco Packet Tracer topologies, subnetting and configuration activities.</p></div>
+        <div class="svc"><h3>Essays, reports and reflections</h3><p>Reaction papers, case studies, written reports and reflection papers, with proper citations.</p></div>
+        <div class="svc"><h3>Math and data work</h3><p>Problem sets, spreadsheet analysis and charts, with the solution written out.</p></div>
         <div class="svc"><h3>UI/UX and prototypes</h3><p>Clickable Figma prototypes and screen designs for proposals and app projects.</p></div>
-        <div class="svc"><h3>Slides, diagrams and manuals</h3><p>Defense decks, ERDs, flowcharts, system architecture and user manuals.</p></div>
+        <div class="svc"><h3>Slides, diagrams and manuals</h3><p>Defense decks, flowcharts, system architecture and user manuals.</p></div>
       </div>
       <div class="stack">
         <h3>Languages</h3>
@@ -227,10 +235,18 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
         </div>
       </div>
 
+      <div class="feature flip">
+        <div>
+          <span class="kind">Android app and web dashboard</span>
+          <h3>EcoPulse</h3>
+          <p>Smart waste management for Baguio barangays. Residents scan a bin or report a problem from their phone, and officials see hotspots, dispatch crews and track reports on the dashboard. Designed in Figma first, then built in Android Studio.</p>
+        </div>
+        <div class="shot reveal"><img src="assets/ecopulse.png" alt="EcoPulse: the barangay dashboard with collection charts and hotspots, next to the resident phone app" width="1600" height="900" loading="lazy"></div>
+      </div>
+
       <div class="list">
         <div class="row"><h3>Monolith Works IMS</h3><span>Web app</span><p>Inventory, point of sale and reports on Supabase, used to run a real 3D printing shop.</p></div>
         <div class="row"><h3>Crack &amp; Cup POS and Ops</h3><span>Web apps</span><p>Point of sale with invoices, discounts and offline sync on Supabase, plus a back-office app for orders, inventory costing, staff schedules and payroll. Runs a rage room and coffee shop.</p></div>
-        <div class="row"><h3>EcoPulse</h3><span>Android app</span><p>Smart waste management app for Baguio, designed in Figma first, then built in Android Studio.</p></div>
         <div class="row"><h3>Cloud Lab</h3><span>Web demo</span><p>An interactive simulation of containers, self-healing and serverless scaling. <a href="https://costeau-jp.github.io/cloud-lab/">Try it</a></p></div>
         <div class="row"><h3>Smart water grid for Baguio</h3><span>Research paper</span><p>Operating-system scheduling ideas applied to the city's water-rotation problem.</p></div>
         <div class="row"><h3>Cloud-native, serverless and platform engineering</h3><span>Seminar deck</span><p>A one-hour presentation for an emerging technologies course.</p></div>
