@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>halfmark - Academic Works</title>
+<meta name="theme-color" content="#0E1525">
 <meta name="description" content="Research papers, capstone and thesis systems, apps and games. See the first half of your project before you pay.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='44' fill='%23101828' stroke='%23101828' stroke-width='7'/%3E%3Cpath d='M50 6 A44 44 0 0 0 50 94 Z' fill='%23F5C518'/%3E%3Cpath d='M59 51 L68 61 L84 40' fill='none' stroke='%23EEF1F5' stroke-width='8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -11,12 +12,12 @@
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 :root{
-  --paper:#EEF1F5; --ink:#101828; --graphite:#4A5567; --line:#D3DAE4; --mark:#F5C518; --white:#FFFFFF;
+  --paper:#0E1525; --ink:#E9EDF3; --graphite:#9CA7BA; --line:#25314A; --mark:#F5C518; --white:#151E31; --navy:#0E1525;
   --ease:cubic-bezier(.22,.8,.24,1);
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.6 'Instrument Sans',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+body{margin:0;background-color:var(--paper);color:var(--ink);font:400 17px/1.6 'Instrument Sans',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
 img{display:block;max-width:100%}
 a{color:inherit}
 :focus-visible{outline:3px solid var(--ink);outline-offset:3px;border-radius:4px}
@@ -25,7 +26,7 @@ h1,h2,h3{font-family:'Bricolage Grotesque',sans-serif;margin:0;letter-spacing:-.
 
 /* header */
 header{position:sticky;top:0;z-index:10;transition:background .4s var(--ease),box-shadow .4s var(--ease)}
-header.scrolled{background:rgba(238,241,245,.82);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);box-shadow:0 1px 0 var(--line)}
+header.scrolled{background:rgba(14,21,37,.8);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);box-shadow:0 1px 0 var(--line)}
 .bar{display:flex;align-items:center;justify-content:space-between;gap:20px;height:72px}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none;font:700 21px/1 'Bricolage Grotesque',sans-serif;letter-spacing:-.02em}
 nav{display:flex;gap:28px;font-weight:500;font-size:15px}
@@ -34,6 +35,7 @@ nav a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;bac
 nav a:hover::after{transform:scaleX(1);transform-origin:left}
 
 /* hero */
+main>.hero{background-image:linear-gradient(rgba(233,237,243,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(233,237,243,.045) 1px,transparent 1px);background-size:48px 48px;background-position:-1px -1px}
 .hero{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:48px;align-items:center;padding-top:72px;padding-bottom:112px}
 .hero h1{font-size:clamp(46px,7.2vw,96px);line-height:.98;font-weight:800}
 .hero h1 .line{display:block;overflow:hidden;padding-bottom:.06em}
@@ -80,7 +82,7 @@ section{padding:104px 0;border-top:1px solid var(--line)}
 
 /* work */
 .feature{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:40px;align-items:center;margin-bottom:64px}
-.shot{overflow:hidden;border-radius:14px;background:var(--ink)}
+.shot{overflow:hidden;border-radius:14px;background:#000;box-shadow:0 0 0 1px var(--line)}
 .shot img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;transition:transform .9s var(--ease)}
 .shot:hover img{transform:scale(1.035)}
 .pixel img{image-rendering:pixelated}
@@ -107,7 +109,7 @@ section{padding:104px 0;border-top:1px solid var(--line)}
 .steps li{counter-increment:s}
 .steps li::before{content:counter(s);display:block;font:800 40px/1 'Bricolage Grotesque',sans-serif;margin-bottom:16px;color:var(--line);transition:color .6s var(--ease)}
 .steps.on li::before{color:var(--ink)}
-.steps.on li:nth-child(3)::before{color:var(--ink);text-shadow:none;background:linear-gradient(transparent 55%,var(--mark) 55%);display:inline-block;padding:0 4px}
+.steps.on li:nth-child(3)::before{color:var(--navy);background:var(--mark);display:inline-block;padding:4px 10px 2px;border-radius:8px;margin:-6px 0 16px -10px}
 .steps h3{font-size:20px;font-weight:700}
 .steps p{margin:8px 0 0;color:var(--graphite);font-size:16px}
 
@@ -144,7 +146,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 <header id="top">
   <div class="wrap bar">
     <a class="brand" href="#top" aria-label="halfmark home">
-      <svg width="30" height="30" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="44" fill="none" stroke="#101828" stroke-width="8"/><path d="M50 6 A44 44 0 0 0 50 94 Z" fill="#F5C518"/><path d="M59 51 L68 61 L84 40" fill="none" stroke="#101828" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <svg width="30" height="30" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="44" fill="none" stroke="currentColor" stroke-width="8"/><path d="M50 6 A44 44 0 0 0 50 94 Z" fill="#F5C518"/><path d="M59 51 L68 61 L84 40" fill="none" stroke="currentColor" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/></svg>
       halfmark
     </a>
     <nav aria-label="Main">
