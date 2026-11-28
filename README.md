@@ -1,3 +1,3 @@
-# Halfmark Academic Works
+# halfmark Academic Works
 
-Portfolio of Jirus Patrick Berto.
+Portfolio site.
