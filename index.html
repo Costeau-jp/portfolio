@@ -99,6 +99,7 @@ section{padding:104px 0;border-top:1px solid var(--line)}
 .feature h3{font-size:44px;font-weight:800;line-height:1}
 .kind{display:block;margin-bottom:12px;color:var(--graphite);font-size:15px}
 .feature p,.pair p{margin:14px 0 0;color:var(--graphite)}
+.feature a{text-underline-offset:3px}
 .feature.flip{grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);margin-bottom:72px}
 .pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px;margin-bottom:72px}
 .pair h3{font-size:28px;font-weight:700;margin-top:22px}
@@ -256,8 +257,16 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
         <div class="shot reveal"><img src="assets/ecopulse.png" alt="EcoPulse: the barangay dashboard with collection charts and hotspots, next to the resident phone app" width="1600" height="900" loading="lazy"></div>
       </div>
 
+      <div class="feature">
+        <div class="shot reveal"><img src="assets/monolith.png" alt="Monolith Works IMS dashboard with revenue, profit, a sales chart and filament stock levels" width="1440" height="900" loading="lazy"></div>
+        <div>
+          <span class="kind">Web app</span>
+          <h3>Monolith Works IMS</h3>
+          <p>Inventory, point of sale and reports for a 3D printing shop. Filament is costed by the gram, so every job is priced right. <a href="https://costeau-jp.github.io/monolith-works-app/">Try the demo</a></p>
+        </div>
+      </div>
+
       <div class="list">
-        <div class="row"><h3>Monolith Works IMS</h3><span>Web app</span><p>Inventory, point of sale and reports on Supabase, used to run a real 3D printing shop.</p></div>
         <div class="row"><h3>Crack &amp; Cup POS and Ops</h3><span>Web apps</span><p>Point of sale with invoices, discounts and offline sync on Supabase, plus a back-office app for orders, inventory costing, staff schedules and payroll. Runs a rage room and coffee shop.</p></div>
         <div class="row"><h3>Cloud Lab</h3><span>Web demo</span><p>An interactive simulation of containers, self-healing and serverless scaling. <a href="https://costeau-jp.github.io/cloud-lab/">Try it</a></p></div>
         <div class="row"><h3>Smart water grid for Baguio</h3><span>Research paper</span><p>Operating-system scheduling ideas applied to the city's water-rotation problem.</p></div>
